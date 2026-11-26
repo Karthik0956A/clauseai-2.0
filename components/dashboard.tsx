@@ -4,7 +4,7 @@ import DashboardHeader from "@/components/dashboard-header"
 import DocumentUploader from "@/components/document-uploader"
 import ChatInterface from "@/components/chat-interface"
 import AgreementComparator from "@/components/agreement-comparator"
-import LawyerDirectory from "@/components/lawyer-directory"
+// import LawyerDirectory from "@/components/lawyer-directory"
 import RiskVisualization from "@/components/risk-visualization"
 import ChatHistory from "@/components/chat-history"
 
@@ -130,7 +130,7 @@ export default function Dashboard({ user, onLogout }: DashboardProps) {
             { id: "chat", label: "Chat", icon: "💬" },
             // { id: "history", label: "History", icon: "clock" }, // Hidden per user request
             { id: "compare", label: "Compare", icon: "🔄" },
-            { id: "lawyers", label: "Lawyers", icon: "⚖️" },
+            // { id: "lawyers", label: "Lawyers", icon: "⚖️" },
             { id: "risk", label: "Risk Analysis", icon: "⚠️" },
           ].map((tab) => (
             <button
@@ -320,7 +320,7 @@ export default function Dashboard({ user, onLogout }: DashboardProps) {
 
         {activeTab === "compare" && <AgreementComparator />}
 
-        {activeTab === "lawyers" && <LawyerDirectory />}
+        {/* {activeTab === "lawyers" && <LawyerDirectory />} */}
 
         {activeTab === "risk" && (
           <div className="space-y-6 animate-in fade-in">
